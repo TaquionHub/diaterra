@@ -1,8 +1,8 @@
 export const PRODUCTS = Object.freeze({
-  'diatomea-2': { id: 'diatomea-2', family: 'diatomea', name: 'Tierra de diatomeas', variant: 'Bolsa de 2 kg', image: 'bolsa-2kg-web.png', price: null },
-  'diatomea-5': { id: 'diatomea-5', family: 'diatomea', name: 'Tierra de diatomeas', variant: 'Bolsa de 5 kg', image: 'bolsa-5kg-web.png', price: null },
-  'diatomea-25': { id: 'diatomea-25', family: 'diatomea', name: 'Tierra de diatomeas', variant: 'Bolsa de 25 kg', image: 'bolsa-25kg-web.png', price: null },
-  mezcla: { id: 'mezcla', family: 'mezcla', name: 'Tierra negra con diatomea al 10%', variant: 'Presentación a confirmar', image: 'tierra-mezcla-ilustrativa.jpg', illustrative: true, price: null }
+  'diatomea-2': { id: 'diatomea-2', family: 'diatomea', name: 'Tierra de diatomeas', variant: 'Bolsa de 2 kg', image: 'bolsa-2kg-web.png', price: 15000 },
+  'diatomea-5': { id: 'diatomea-5', family: 'diatomea', name: 'Tierra de diatomeas', variant: 'Bolsa de 5 kg', image: 'bolsa-5kg-web.png', price: 25000 },
+  'diatomea-20': { id: 'diatomea-20', family: 'diatomea', name: 'Tierra de diatomeas', variant: 'Bolsa de 20 kg', image: 'deposito-bolsas.jpg', illustrative: true, price: 40000 },
+  mezcla: { id: 'mezcla', family: 'mezcla', name: 'Tierra negra con diatomea al 10%', variant: 'Bolsa de 5 kg', image: 'tierra-mezcla-ilustrativa.jpg', illustrative: true, price: 20000 }
 });
 export const STORAGE_KEY = 'diaterra-cart-v1';
 export function normalizeCart(value) {
